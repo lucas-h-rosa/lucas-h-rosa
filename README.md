@@ -1,8 +1,4 @@
-<h1 align="center">Olá, eu sou o Lucas! 👋</h1>
-
-<p align="center">
-  Construo aplicações web, integrações e automações, e almejo a segurança da informação.
-</p>
+# 👋 Olá, eu sou o Lucas!
 
 <p align="center">
   <a href="https://lucas-h-rosa.github.io">
@@ -12,14 +8,20 @@
     <img src="https://img.shields.io/badge/E--mail-contato.lucashrosa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
   </a>
   <a href="https://www.linkedin.com/in/lucas-hochmann-rosa">
-    <img src="https://img.shields.io/badge/LinkedIn-Lucas%20Hochmann%20Rosa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Lucas_Hochmann_Rosa-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn Lucas Hochmann Rosa">
   </a>
   <a href="https://www.instagram.com/lucas_h_rosa/">
     <img src="https://img.shields.io/badge/Instagram-lucas__h__rosa-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 </p>
 
-## 👨‍💻 Sobre mim
+<p align="center">🇧🇷 Português · <a href="README.en.md">🇺🇸 English</a></p>
+
+> Construo aplicações web, integrações e automações, e almejo a segurança da informação.
+
+---
+
+## 📌 Sobre mim
 
 Sou **Lucas Hochmann Rosa**, de Chapecó (SC). Gosto de transformar processos manuais em sistemas automatizados, organizados e fáceis de evoluir.
 
@@ -27,11 +29,15 @@ Meu foco hoje é construir soluções que saem do papel e resolvem problemas rea
 
 Atualmente sou **Técnico em Desenvolvimento de Sistemas no SENAC** e formado no **Ensino Médio SESI**. Tenho experiência com desenvolvimento web, aplicações Java, integração de **APIs REST** e **webhooks**, dashboards e automações. Também gosto de IoT e robótica: participo da equipe **WestSharks** na FIRST Tech Challenge.
 
-## 🛠️ Tecnologias e ferramentas
+---
+
+## 🧰 Tecnologias
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,python,java,postgres,mysql,docker,git,github,arduino" alt="Tecnologias" />
 </p>
+
+---
 
 ## 📊 Estatísticas
 
@@ -41,6 +47,21 @@ Atualmente sou **Técnico em Desenvolvimento de Sistemas no SENAC** e formado no
   </a>
 </p>
 
+---
+
 ## 🔄 Recomeço
 
 Em meados de setembro de 2026 perdi o acesso à minha conta antiga do GitHub e estou reconstruindo aqui o meu progresso: projetos, histórico e documentação. A ideia é voltar a contribuir e a compartilhar o que aprendo, para me integrar melhor à comunidade e inspirar quem está começando.
+
+---
+
+## 👨‍💻 Autor
+
+**Lucas Hochmann Rosa**
+
+- GitHub: <https://github.com/lucas-h-rosa>
+- Portfólio: <https://lucas-h-rosa.github.io>
+- LinkedIn: <https://www.linkedin.com/in/lucas-hochmann-rosa>
+- E-mail: contato.lucashrosa@gmail.com
+
+---
