@@ -5,10 +5,6 @@
 </p>
 
 <p align="center">
-  JavaScript • TypeScript • Python • Java • SQL
-</p>
-
-<p align="center">
   <a href="https://lucas-h-rosa.github.io">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-lucas--h--rosa.github.io-2BB1DC?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio">
   </a>
@@ -31,12 +27,6 @@ Meu foco hoje é construir soluções que saem do papel e resolvem problemas rea
 
 Atualmente sou **Técnico em Desenvolvimento de Sistemas no SENAC** e formado no **Ensino Médio SESI**. Tenho experiência com desenvolvimento web, aplicações Java, integração de **APIs REST** e **webhooks**, dashboards e automações. Também gosto de IoT e robótica: participo da equipe **WestSharks** na FIRST Tech Challenge.
 
-## 🔄 Recomeço
-
-Perdi o acesso à minha conta antiga do GitHub e estou reconstruindo aqui o meu progresso: projetos, histórico e documentação. A ideia é voltar a contribuir e a compartilhar o que aprendo, para me integrar melhor à comunidade e inspirar quem está começando.
-
-Os projetos vão reaparecendo aos poucos. O que já está de pé, com o problema, a solução e as escolhas técnicas de cada um, está no [portfólio](https://lucas-h-rosa.github.io).
-
 ## 🛠️ Tecnologias e ferramentas
 
 <p align="center">
@@ -50,3 +40,7 @@ Os projetos vão reaparecendo aos poucos. O que já está de pé, com o problema
     <img src="https://streak-stats.demolab.com?user=lucas-h-rosa&theme=github-dark-blue&locale=pt_BR&hide_border=false" alt="Sequência de contribuições no GitHub" />
   </a>
 </p>
+
+## 🔄 Recomeço
+
+Em meados de setembro de 2026 perdi o acesso à minha conta antiga do GitHub e estou reconstruindo aqui o meu progresso: projetos, histórico e documentação. A ideia é voltar a contribuir e a compartilhar o que aprendo, para me integrar melhor à comunidade e inspirar quem está começando.
