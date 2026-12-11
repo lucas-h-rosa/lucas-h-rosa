@@ -27,23 +27,15 @@
 
 Sou **Lucas Hochmann Rosa**, de Chapecó (SC). Gosto de transformar processos manuais em sistemas automatizados, organizados e fáceis de evoluir.
 
-Concluí o **Técnico em Desenvolvimento de Sistemas no SENAC** e o **Ensino Médio no SESI**. Tenho experiência com desenvolvimento web, aplicações Java, integração de **APIs REST** e **webhooks**, dashboards e automações. Também gosto de IoT e robótica: participo da equipe **WestSharks** na FIRST Tech Challenge.
-
 Meu foco hoje é construir soluções que saem do papel e resolvem problemas reais, com arquitetura clara, documentação em português e inglês e atenção à segurança da informação.
 
-## 🚀 Projetos em destaque
+Atualmente sou **Técnico em Desenvolvimento de Sistemas no SENAC** e formado no **Ensino Médio SESI**. Tenho experiência com desenvolvimento web, aplicações Java, integração de **APIs REST** e **webhooks**, dashboards e automações. Também gosto de IoT e robótica: participo da equipe **WestSharks** na FIRST Tech Challenge.
 
-| Projeto | O que faz |
-|---|---|
-| [ftc-buzz-simulator](https://github.com/lucas-h-rosa/ftc-buzz-simulator) | Simulador 3D da temporada FTC BIOBUZZ, para treinar estratégia, pilotagem e programação no navegador. |
-| [garden-monitor-web](https://github.com/lucas-h-rosa/garden-monitor-web) | Monitoramento de horta com sensores reais (ESP8266), dashboard e irrigação automática. |
-| [pac-checklist-web](https://github.com/lucas-h-rosa/pac-checklist-web) | Checklists de conformidade com API, frontend e banco PostgreSQL. |
-| [intelbras-lpr-webhook](https://github.com/lucas-h-rosa/intelbras-lpr-webhook) | Webhook que recebe leituras de placas de câmeras Intelbras e guarda no PostgreSQL. |
-| [barber-shop-suite](https://github.com/lucas-h-rosa/barber-shop-suite) | Gestão de barbearia em Java, com app desktop, API REST e interface web. |
-| [whatsapp-web-api](https://github.com/lucas-h-rosa/whatsapp-web-api) | API e painel para enviar e organizar mensagens do WhatsApp. |
-| [youtube-transcriber-web](https://github.com/lucas-h-rosa/youtube-transcriber-web) | Transcrição de vídeos do YouTube com revisão opcional por IA local. |
+## 🔄 Recomeço
 
-Veja todos os projetos, com o problema, a solução e as escolhas técnicas, no [portfólio](https://lucas-h-rosa.github.io).
+Perdi o acesso à minha conta antiga do GitHub e estou reconstruindo aqui o meu progresso: projetos, histórico e documentação. A ideia é voltar a contribuir e a compartilhar o que aprendo, para me integrar melhor à comunidade e inspirar quem está começando.
+
+Os projetos vão reaparecendo aos poucos. O que já está de pé, com o problema, a solução e as escolhas técnicas de cada um, está no [portfólio](https://lucas-h-rosa.github.io).
 
 ## 🛠️ Tecnologias e ferramentas
 
