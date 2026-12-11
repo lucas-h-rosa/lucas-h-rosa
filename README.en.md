@@ -31,10 +31,10 @@ I'm currently a **Systems Development Technician at SENAC** and a graduate of **
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,tailwind,nodejs,python,java,postgres,mysql,docker,git,github,arduino" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java" alt="Languages" />
 </p>
 
 ---
@@ -45,6 +45,14 @@ I'm currently a **Systems Development Technician at SENAC** and a graduate of **
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=lucas-h-rosa&theme=github-dark-blue&locale=en&hide_border=false" alt="GitHub contribution streak" />
   </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucas-h-rosa/lucas-h-rosa/pacman-output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucas-h-rosa/lucas-h-rosa/pacman-output/pacman-contribution-graph.svg">
+    <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/lucas-h-rosa/lucas-h-rosa/pacman-output/pacman-contribution-graph.svg">
+  </picture>
 </p>
 
 ---
